@@ -1,0 +1,6 @@
+tests/order/UserOrdersTest.class
+config/BaseTest.class
+tests/user/UserCreationTest.class
+tests/user/UserClient.class
+tests/order/OrderCreateTest.class
+tests/user/UserLoginTest.class
