@@ -1,0 +1,7 @@
+util/UserGenerator.class
+org/example/Main.class
+model/UserCredentials.class
+model/User.class
+model/OrderRequest.class
+client/UserClient.class
+client/OrderClient.class
